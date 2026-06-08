@@ -1,0 +1,93 @@
+.services-section {
+  min-height: calc(100vh - 4rem);
+  background: linear-gradient(to right, #780000, #a40e18);
+  padding: 60px 5%;
+  text-align: center;
+}
+
+.services-section h2 {
+  font-family: "Finlandica Headline", sans-serif;
+  font-size: 50px;
+  color: #fff7ef;
+  margin-bottom: 15px;
+}
+
+.services-intro {
+  max-width: 700px;
+  margin: 0 auto 40px;
+  color: #f8d7d7;
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.service-card {
+  background-color: #fff7ef;
+  padding: 30px 25px;
+  border-radius: 18px;
+  text-align: left;
+  transition: 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  background-color: #fbf0e6;
+}
+
+.service-card h3 {
+  font-family: "Poppins", sans-serif;
+  font-size: 22px;
+  color: #334155;
+  margin-bottom: 12px;
+}
+
+.service-card p {
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  color: #475569;
+  line-height: 1.6;
+}
+.back-home-btn {
+  display: inline-block;
+  margin-top: 35px;
+  padding: 12px 30px;
+  background-color: #ef233c;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.back-home-btn:hover {
+  background-color: #c9182b;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 900px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .services-section h2 {
+    font-size: 38px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card {
+    text-align: center;
+  }
+}

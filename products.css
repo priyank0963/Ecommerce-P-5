@@ -1,0 +1,180 @@
+
+header {
+  min-height: 4rem;
+  background-color: #ef233c;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 6%;
+}
+
+header h1 {
+  color: beige;
+  font-size: 35px;
+  font-weight: 400;
+  font-family: "Playwrite GB J Guides", cursive;
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 35px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: beige;
+  font-family: "Poppins", sans-serif;
+  font-size: 17px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #ffe6a7;
+}
+.see-more-btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 12px 32px;
+  background-color: #ef233c;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.see-more-btn:hover {
+  background-color: #c9182b;
+  transform: translateY(-3px);
+}
+
+.all-products-section {
+  min-height: calc(100vh - 4rem);
+  background: linear-gradient(to right, #780000, #a40e18);
+  padding: 60px 5%;
+  text-align: center;
+}
+
+.all-products-section h2 {
+  font-family: "Finlandica Headline", sans-serif;
+  font-size: 50px;
+  color: #fff7ef;
+  margin-bottom: 12px;
+}
+
+.all-products-intro {
+  max-width: 750px;
+  margin: 0 auto 40px;
+  color: #f8d7d7;
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.all-products-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.all-product-card {
+  background-color: #fff7ef;
+  border-radius: 25px;
+  padding: 30px;
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  text-align: left;
+}
+
+.all-product-info {
+  width: 55%;
+}
+
+.all-product-info h3 {
+  font-family: "Poppins", sans-serif;
+  font-size: 28px;
+  color: #334155;
+  margin-bottom: 15px;
+}
+
+.all-product-info p {
+  font-family: "Poppins", sans-serif;
+  font-size: 17px;
+  line-height: 1.7;
+  color: #475569;
+  margin-bottom: 15px;
+}
+
+.all-product-price {
+  font-size: 24px !important;
+  font-weight: 600;
+  color: #ef233c !important;
+}
+
+.all-product-info button {
+  padding: 12px 28px;
+  border: none;
+  border-radius: 10px;
+  background-color: #ef233c;
+  color: white;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.all-product-info button:hover {
+  background-color: #c9182b;
+}
+
+.all-product-img {
+  width: 45%;
+  height: 320px;
+  overflow: hidden;
+  border-radius: 18px;
+  background-color: #fff7ef;
+  border-radius: 18px;
+ }
+
+.all-product-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+  padding: 10px;
+  border-radius: 15px;
+  border-radius: 18px;
+
+}
+
+@media (max-width: 768px) {
+  .all-products-section h2 {
+    font-size: 38px;
+  }
+
+  .all-product-card {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 22px;
+  }
+
+  .all-product-info,
+   .all-product-img {
+    width: 100%;
+    height: 260px;
+
+  .all-product-info h3 {
+    font-size: 24px;
+  }
+
+  .all-product-img img {
+    height: 230px;
+  }
+}

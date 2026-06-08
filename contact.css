@@ -1,0 +1,164 @@
+header {
+  min-height: 4rem;
+  background-color: #ef233c;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 6%;
+}
+
+header h1 {
+  color: beige;
+  font-size: 35px;
+  font-weight: 400;
+  font-family: "Playwrite GB J Guides", cursive;
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 35px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: beige;
+  font-family: "Poppins", sans-serif;
+  font-size: 17px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #ffe6a7;
+}
+
+.contact-section {
+  min-height: calc(100vh - 4rem);
+  background: linear-gradient(to right, #780000, #a40e18);
+  padding: 60px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-container {
+  width: 90%;
+  background-color: #fff7ef;
+  border-radius: 30px;
+  padding: 50px;
+  display: flex;
+  gap: 50px;
+  align-items: center;
+}
+
+.contact-info {
+  width: 45%;
+  color: #334155;
+}
+
+.contact-info h2 {
+  font-family: "Finlandica Headline", sans-serif;
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.contact-info p {
+  font-family: "Poppins", sans-serif;
+  font-size: 17px;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+.contact-details {
+  margin-top: 25px;
+}
+
+.contact-form {
+  width: 55%;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px 18px;
+  border: 1px solid #f1d9c9;
+  border-radius: 10px;
+  outline: none;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  background-color: white;
+  color: #334155;
+}
+
+.contact-form textarea {
+  min-height: 150px;
+  resize: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #ef233c;
+}
+
+.contact-form button {
+  padding: 14px 25px;
+  border: none;
+  border-radius: 10px;
+  background-color: #ef233c;
+  color: white;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+
+
+.contact-form button:hover {
+  background-color: #c9182b;
+}
+
+@media (max-width: 768px) {
+    header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+  }
+
+  header h1 {
+    font-size: 30px;
+  }
+
+  nav ul li a {
+    font-size: 15px;
+  }
+
+  .contact-container {
+    flex-direction: column;
+    padding: 30px 20px;
+  }
+
+  .contact-info,
+  .contact-form {
+    width: 100%;
+  }
+
+  .contact-info {
+    text-align: center;
+  }
+
+  .contact-info h2 {
+    font-size: 38px;
+  }
+}
